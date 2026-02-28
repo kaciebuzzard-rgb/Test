@@ -1,0 +1,21 @@
+echo "# Test" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kaciebuzzard-rgb/Test.git
+git push -u origin main
+<div class="nav">
+  <div class="container nav-inner">
+    <div class="brand">
+      <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    </div>
+    <nav class="nav-links">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/services/' | relative_url }}">Services</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/excerpts/' | relative_url }}">Excerpts</a>
+    </nav>
+  </div>
+</div>
